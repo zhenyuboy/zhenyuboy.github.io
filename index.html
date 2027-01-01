@@ -1,212 +1,364 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-	<meta name="generator" content="Hugo 0.42.1" />
-	<meta name="robots" content="noodp" />
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-	
-	<title>Zhenyu Huang</title>
-	
-	<meta name="description" content="Zhenyu Huang's homepage">
-	<meta name="image" content="">
-	<meta name="author" content="Zhenyu Huang">
-    	<meta name="keywords" content="Zhenyu Huang, WHU, SJTU, Mathematics">
-	
-	<meta name="og:title" content="Zhenyu Huang">
-	<meta name="og:description" content="Zhenyu Huang's homepage">
-	
-	<meta name="og:url" content="https://zhenyuhuang.com/">
-	<meta name="og:site_name" content="">
-	<meta name="og:type" content="article">
-	
-	<meta name="article:tag" content="">
-	<link rel="stylesheet" type="text/css" href="./style.css">
-	<link rel="icon" type="image/ico" href="/icon.ico">
-    	<link rel="shortcut-icon" type="image/ico" href="/icon.ico">
-
-	
-	
-<script>
-var doNotTrack = false;
-if (!doNotTrack) {
-	window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
-	ga('create', 'UA-72495497-1', 'auto');
-	
-	ga('send', 'pageview');
-}
-</script>
-<script async src='https://www.google-analytics.com/analytics.js'></script>
-
-	<script defer src="/static/fontawesome/fontawesome-all.js"></script>
-
-<script>
-	function toggle_menu() {
-		var x = document.getElementById("menu_bar");
-		if (x.style.display === "none") {
-			x.style.display = "inline";
-		} else {
-			x.style.display = "none";
-		}
-	}
-</script>
-
-<script> 
-	
-	// Function to toggle the plus menu into minus 
-	function rev_menu_bar_toggle(x) { 
-		x.classList.toggle("af_menu_icon"); 
-	} 
-</script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zhenyu Huang · 黄镇宇 | Mathematics</title>
+  <meta name="description" content="Zhenyu Huang, PhD candidate in mathematics at Shanghai Jiao Tong University. Research on interacting particle systems, mean-field limits, and the random batch method.">
+  <meta name="author" content="Zhenyu Huang">
+  <meta name="theme-color" content="#ffffff">
+  <script id="initial-theme">
+    (() => {
+      let pref;
+      try { pref = localStorage.getItem('zh-homepage-theme'); } catch {}
+      const dark = pref === 'dark' || (pref !== 'light' && window.matchMedia?.('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      document.querySelector('meta[name="theme-color"]').content = dark ? '#101824' : '#ffffff';
+    })();
+  </script>
+  <link rel="icon" href="monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="homepage.css">
+  <script defer src="site.js"></script>
 </head>
-
 <body>
-
-<header>
-	<div style="text-align: bottom">
-			<!-- Bar icon for navigation -->
-				<a href="javascript:void(0);" class="icon" onclick="toggle_menu()" style="color: #333;"> 
-				<span onclick="rev_menu_bar_toggle(this)" class="menu_icon"></span>
-				</a>
-				&nbsp;&nbsp;&nbsp;&nbsp;
-				<a href="/" class="namelogo">Zhenyu Huang</a>
-				<div id="menu_bar", style="display: none; float: right;"> 
-				<menu>
-					<a href="/profile/zyhCV.pdf" style="color:#333;">CV</a>
-					&nbsp;&nbsp;&nbsp;
-					<a href="/notes/" style="color:#333;">Notes</a>
-					&nbsp;&nbsp;&nbsp;
-					<!--
-					<a href="/reading-list/" style="color:#333;">Reading List</a>
-                                        -->
-				</menu> 
-				</div>	 
-	</div>
-	<!--
-		<div style="text-align: bottom">
-		<a href="https://zhenyuhuang.com/" style="float: left;" class="namelogo">Zhenyu Huang</a>
-	<a href="https://zhenyuhuang.com/Free-Time-List/" style="color:#777; float: right">Free Time List</a>
-	<a href="https://zhenyuhuang.com/Blog/" style="color:#777; float: right">Blog&nbsp;&nbsp;&nbsp;</a>
-	<a href="https://zhenyuhuang.com/Resources/" style="color:#777; float: right">Resources&nbsp;&nbsp;&nbsp;</a>
-       
-	<a href="https://zhenyuhuang.com/profile/zyhCV.pdf" style="color:#777; float: right">CV&nbsp;&nbsp;&nbsp;</a>
-	
-	</div>
-	 -->
-</header>
-
-
-
-<div class="content">
-  <h1></h1>
-  <aside></aside>
-  <p>
-
-<p><img class="profile-picture" src="zyh.png"></p>
-<span style='font-size:15px;'>my constellation: &#9803; My MBTI: <b>ENFP</b></span>
-<p> I am currently a first year Ph.D student in the Institute of Natural Sciences <a href="https://ins.sjtu.edu.cn">(INS)</a> at Shanghai Jiaotong University, 
-	advised by <a href="https://ins.sjtu.edu.cn/people/shijin/#brief-introduction">Shi Jin</a>. 
-	Previously, I received a BS in Mathematics in the Department of Mathematics and Statistics at <a href="http://maths.whu.edu.cn">Wuhan University</a>.
-	</p>
-
-<p>Please reach out via zhenyuhuang [at] sjtu [dot] edu [dot] cn </p>
-
-<p><br></p>
-
-<h4 id="Reseach Interests" class="subtitle">Research Interests</h2>
-<p>My recent work has focused on the <b>stochastic numerical method</b> and <b>kinetic theory</b>.</p>
-
-
-<script>
-function absSUM() {
-	var x = document.getElementById("abs-summit");
-	if (x.style.display === "none") {
-		x.style.display = "block";
-	} else {
-		x.style.display = "none";
-	}
-}
-</script>
-
-<script>
-function absICM() {
-	var x = document.getElementById("abs-icm");
-	if (x.style.display === "none") {
-		x.style.display = "block";
-	} else {
-		x.style.display = "none";
-	}
-}
-</script>
-
-<!--
-<h4 id="Teaching" class="subtitle">Teaching</h4>
-<p>
-	<b>CS760</b>, Machine Learning, Daniel Pimentel-Alarcón, UW-Madison, Fall 2020 (TA).</br>
-	<b>CS760</b>, Machine Learning, Yingyu Liang, UW-Madison, Spring 2021 (TA).
-</p>
-
-<h4 id="contest" class='subtitle'>Contests</h4>
-<p><b>AI Solution for In Vitro Diagnostics and Pharmaceutical Business</b>
-<br>
-<a href="https://www.facebook.com/events/shanghai-advanced-institute-of-finance-master-of-finance/2019-saif-mf-international-youth-leadership-finance-summit/326413831484071/">International Youth Leadership Finance Summit</a>, 
-<a href="http://en.saif.sjtu.edu.cn/">SAIF</a>, 2019
-<br>
-<a id="abs-summit-button" onclick="absSUM()" class="morecontent">abstract</a> / <a href="./contest/2019IYLFS_slide.pdf" class="morecontent">slides</a></p>
-<div id="abs-summit" style="display:none;">
-<blockquote>We designed AI solutions for a real health company <i>Haiershi</i> to its in vitro diagnostics and pharmaceutical business. 
-	We also presented a roadshow to the investors in order to seek equity financing in the summit.
-</blockquote>
-</div>
-
-<p><b>Climate-based Fragility Measurement Model for Regions in the World</b>
-<br>
-<a href="https://www.comap.com/undergraduate/contests/index.html">The Interdisciplinary Contest in Modeling</a>, 
-<a href="https://www.comap.com/">Comap</a>, 2018
-<br>
-<a id="abs-icm-button" onclick="absICM()" class="morecontent">abstract</a> / <a href="./contest/2018ICM.pdf" class="morecontent">report</a></p>
-<div id="abs-icm" style="display:none;">
-<blockquote>
-		We designed the SPEC index to evaluate regional fragility concerning effects of climate change, and formulated the self-regulatory factor to model the tipping-point of regional stabilities.
-		We futher collected and cleaned relevant data of 178 countries worldwide to test our model. Our SPEC score corresponded to the traditional Fragile State Index but stressed the effects of climate change.
-		Eventually our team was designated as Outstanding Winner (top 0.16% in over 20,000 teams in the world).
-</blockquote>
-</div>
--->
-<!--
-<h2 id="explorations">Exploration</h2>
-<p><strong>Adaptive Moving Mesh Method for Blow-up Equations with e<sup>μ</sup> Nonlinearity</strong>
-<br>
-Coursework for <i>Numerical Methods for Differential Equations</i>, Spring 2019
-<br>
-[<a href="./explorations/2019NumPDE.pdf">report</a>, <a href=https://github.com/zephyr-cai/Numerical-Moving-Mesh-Method>code</a>]</p>
-
-
-<h4 id="hobbies" class="subtitle">Hobbies</h4>
-<p>In my free time, I enjoy reading, photography, and basketball. Recently, I am into long-distance running.</p>
-
-</p>
-</div>
--->
-<footer>
-	<div style="text-align: top">
-		<div style="float: left;">
-		<p class="footer-subtitle" style="font-size: 90%; color: #333; padding: 0;">MAILING ADDRESS </br>
-		<span style="font-family: serif; line-height: 1.5; color: #373a3c; font-size: 90%;">800 Dongchuan RD Shanghai, Minhang District.</span>
-		</p>
-		</div>
-		<div style="float: right;">
-		<p class="footer-subtitle" style="font-size: 90%; color: #333; padding: 0;">GET IN TOUCH </br>
-		<a href="https://github.com/zhenyuboy" class="morecontent" style="font-size: 80%;">Github</a> / 
-		<a href="https://weibo.com/u/5364544370" class="morecontent" style="font-size: 80%;">Weibo</a> / 
-		<a href="https://www.zhihu.com/people/huang-zhen-yu-6" class="morecontent" style="font-size: 80%;">Zhihu</a>
-		</p>
-		</div>
-	</div>
-</footer>
-<div style="text-align: center;">
-<p class="footer-claim">&copy; 2022 Zhenyu Huang.</p>
-</div>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol viewBox="0 0 24 24" id="mail"><rect x="2.5" y="4.75" width="19" height="14.5" rx="2.1"/><path d="m3 6.5 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+    <symbol viewBox="0 0 24 24" id="cap"><path d="m1.5 9 10.5-5 10.5 5L12 14zM5.5 11v5.4Q12 21.8 18.5 16.4V11M22.5 9v6"/></symbol>
+    <symbol viewBox="0 0 24 24" id="ident"><rect x="2.25" y="4" width="19.5" height="16" rx="2.7"/><circle cx="8.4" cy="10.2" r="2.1"/><path d="M5.1 16c.8-3.1 5.8-3.1 6.6 0m2.5-6.5h4m-4 4.2h4"/></symbol>
+    <symbol viewBox="0 0 24 24" id="globe"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.05" ry="9.4"/><path d="M2.6 12h18.8"/></symbol>
+    <symbol viewBox="0 0 24 24" id="copy"><rect x="8" y="8" width="12.5" height="13" rx="2"/><path d="M15.5 5V4.5a2 2 0 0 0-2-2h-9a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2H5"/></symbol>
+  </svg>
+  <a class="skip" href="#main"><span class="en">Skip to content</span><span class="zh">跳至正文</span></a>
+  <header>
+    <div class="wrap bar">
+      <a class="monogram" href="#about" aria-label="Zhenyu Huang · 黄镇宇"><img class="avatar" src="avatar.webp" width="328" height="328" alt=""><svg viewBox="0 0 112 39" class="initials" role="img" aria-label="ZYH"><title>ZYH</title><g transform="translate(7 3) skewX(-10)">
+<path d="M2 0H27V1.5L7.5 29.6H14.5C21.6 29.6 23 28.1 25.8 21.7H27.3L25.6 32H-.5V30.5L19.2 2.35H13C6.1 2.35 5.1 3.65 3 9.2H1.4Z"/>
+<path d="M28.8 0H43.1V1.5C39.7 1.8 39.2 2.55 40.35 4.9L46 15.7L52.1 5.15C53.45 2.75 52.65 1.75 49.45 1.5V0H60V1.5C57.9 1.8 56.6 2.95 55.1 5.4L47.05 18.7V26.65C47.05 29.55 47.65 30.1 51.9 30.45V32H35.9V30.45C40.1 30.1 40.7 29.55 40.7 26.65V19.25L32.7 4.8C31.45 2.55 30.9 1.8 28.8 1.5Z"/>
+<path transform="translate(1.35 0)" d="M61 0H75.8V1.5C72 1.85 71.55 2.35 71.55 5.25V14.3H85.7V5.25C85.7 2.35 85.1 1.85 81.4 1.5V0H96.2V1.5C92.5 1.85 92.1 2.35 92.1 5.25V26.7C92.1 29.65 92.5 30.15 96.2 30.45V32H81.4V30.45C85.1 30.15 85.7 29.65 85.7 26.7V16.75H71.55V26.7C71.55 29.65 72 30.15 75.8 30.45V32H61V30.45C64.6 30.15 65.15 29.65 65.15 26.7V5.25C65.15 2.35 64.6 1.85 61 1.5Z"/>
+</g><circle class="zyh-dot" cx="105.45" cy="31.6" r="3.7"/></svg></a>
+      <nav aria-label="Main" id="navigation">
+        <a href="#about" aria-current="location"><span class="en">About</span><span class="zh">简介</span></a>
+        <a href="#research"><span class="en">Research</span><span class="zh">研究</span></a>
+        <a href="#education"><span class="en">Education</span><span class="zh">教育经历</span></a>
+        <a href="#publications"><span class="en">Publications</span><span class="zh">论文</span></a>
+        <a href="#talks"><span class="en">Talks &amp; visits</span><span class="zh">报告与访问</span></a>
+        <a href="#teaching"><span class="en">Teaching</span><span class="zh">教学</span></a>
+      </nav>
+      <div class="options">
+        <a class="language" href="?lang=zh" hreflang="zh-CN"><svg aria-hidden="true"><use href="#globe"/></svg><span class="en" lang="zh-CN">中文</span><span class="zh" lang="en">English</span></a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.9 13.7A9.2 9.2 0 0 1 10.3 3.1a9.1 9.1 0 1 0 10.6 10.6Z"/></svg>
+          <svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.1"/><path d="M12 1.8v2.3m0 15.8v2.3M1.8 12h2.3m15.8 0h2.3M4.8 4.8l1.6 1.6m11.2 11.2 1.6 1.6M4.8 19.2l1.6-1.6M17.6 6.4l1.6-1.6"/></svg>
+        </button>
+        <button class="menu" aria-expanded="false" aria-controls="navigation"><span class="sr en">Menu</span><span class="sr zh">菜单</span><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section id="about" aria-labelledby="name">
+      <div class="intro">
+        <h1 id="name"><span lang="en">Zhenyu Huang</span> <span lang="zh-CN">黄镇宇</span></h1>
+        <div class="bio en" lang="en">
+          <p>I’m a PhD candidate in mathematics at <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>, advised by <a href="https://ins.sjtu.edu.cn/people/shijin/#publications">Shi Jin</a>.</p>
+          <p>Many kinetic equations and models of collective behavior can be described in terms of interacting particles. I study how mesoscopic kinetic equations emerge from microscopic particle dynamics in the mean-field limit. This connection guides the design of particle algorithms for solving these equations numerically, tackling optimization problems, and sampling from probability distributions.</p>
+          <p>I am particularly interested in the <a href="#research">random batch method</a> and how its accuracy depends on the number of particles and the time step. My recent work addresses singular interactions governed by the Biot–Savart law.</p>
+        </div>
+        <div class="bio zh" lang="zh-CN">
+          <p>我是<a href="https://www.sjtu.edu.cn/">上海交通大学</a>数学科学学院的博士研究生，导师是<a href="https://ins.sjtu.edu.cn/people/shijin/#publications">金石</a>教授。</p>
+          <p>许多动理学方程和集体行为模型都可以用相互作用粒子系统来描述。我研究微观粒子动力学如何在平均场极限下导出介观动理学方程。利用这一联系，可以设计粒子算法来数值求解这些方程、处理优化问题，或从给定的概率分布中采样。</p>
+          <p>我尤其关注<a href="#research">随机分批法</a>，研究粒子数和时间步长如何影响算法精度。近期的工作聚焦于具有奇异 Biot–Savart 核的涡模型。</p>
+        </div>
+        <div class="contact">
+          <a href="mailto:zhenyuhuang@sjtu.edu.cn"><svg aria-hidden="true"><use href="#mail"/></svg>zhenyuhuang@sjtu.edu.cn</a>
+          <a rel="me" href="https://scholar.google.com/citations?user=Fu-2hK8AAAAJ&amp;hl=zh-CN"><svg aria-hidden="true"><use href="#cap"/></svg><span class="en">Google Scholar</span><span class="zh">谷歌学术</span></a>
+          <a rel="me" href="https://orcid.org/0009-0006-6290-4648" title="ORCID 0009-0006-6290-4648"><svg aria-hidden="true"><use href="#ident"/></svg>ORCID</a>
+        </div>
+      </div>
+      <button type="button" class="portrait" aria-haspopup="dialog" aria-label="View full photo · 查看大图">
+        <img src="profile.webp" width="1296" height="1728" alt="Zhenyu Huang with parrots · 黄镇宇与鹦鹉的合照" fetchpriority="high">
+      </button>
+    </section>
+    <section id="research" aria-labelledby="research-title">
+      <h2 id="research-title"><span class="en">Random batch method</span><span class="zh">随机分批法</span></h2>
+      <p class="lead en">For a fixed batch size, the random batch method (RBM) reduces the computational cost per time step from <span class="math">O(N²)</span> to <span class="math">O(N)</span>, where <span class="math">N</span> is the number of particles.</p>
+      <p class="lead zh">对于含 <span class="math">N</span> 个粒子的系统，固定每组粒子数时，随机分批法（RBM）将单步计算复杂度从 <span class="math">O(N²)</span> 降至 <span class="math">O(N)</span>。</p>
+      <div class="research-grid">
+        <figure class="batch-demo">
+          <div class="fig-title">
+            <h3><span class="en">Pair interactions</span><span class="zh">粒子间的相互作用</span></h3>
+            <button class="reshuffle" type="button" aria-controls="batch-graph">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19.4 9A8 8 0 0 0 5 8M4.6 15A8 8 0 0 0 19 16M19.5 4v5h-5m-10 11v-5h5"/></svg>
+              <span class="en">Reshuffle</span><span class="zh">重新分批</span>
+            </button>
+          </div>
+          <div class="networks">
+            <div class="graph" role="img" aria-label="All pairs · 全相互作用"><svg aria-hidden="true" class="network full" viewBox="0 0 208 208">
+  <path class="pair-lines c0" d="M104 20L146 31.25 M104 20L176.75 62 M104 20L188 104 M104 20L176.75 146 M104 20L146 176.75 M104 20L104 188 M104 20L62 176.75 M104 20L31.25 146 M104 20L20 104 M104 20L31.25 62 M104 20L62 31.25 M146 31.25L176.75 62 M146 31.25L188 104 M146 31.25L176.75 146 M146 31.25L146 176.75 M146 31.25L104 188 M146 31.25L62 176.75 M146 31.25L31.25 146 M146 31.25L20 104 M146 31.25L31.25 62 M146 31.25L62 31.25 M176.75 62L188 104 M176.75 62L176.75 146 M176.75 62L146 176.75 M176.75 62L104 188 M176.75 62L62 176.75 M176.75 62L31.25 146 M176.75 62L20 104 M176.75 62L31.25 62 M176.75 62L62 31.25 M188 104L176.75 146 M188 104L146 176.75 M188 104L104 188 M188 104L62 176.75 M188 104L31.25 146 M188 104L20 104 M188 104L31.25 62 M188 104L62 31.25 M176.75 146L146 176.75 M176.75 146L104 188 M176.75 146L62 176.75 M176.75 146L31.25 146 M176.75 146L20 104 M176.75 146L31.25 62 M176.75 146L62 31.25 M146 176.75L104 188 M146 176.75L62 176.75 M146 176.75L31.25 146 M146 176.75L20 104 M146 176.75L31.25 62 M146 176.75L62 31.25 M104 188L62 176.75 M104 188L31.25 146 M104 188L20 104 M104 188L31.25 62 M104 188L62 31.25 M62 176.75L31.25 146 M62 176.75L20 104 M62 176.75L31.25 62 M62 176.75L62 31.25 M31.25 146L20 104 M31.25 146L31.25 62 M31.25 146L62 31.25 M20 104L31.25 62 M20 104L62 31.25 M31.25 62L62 31.25"/>
+  <g class="node c0" transform="translate(104 20)"><circle r="13.8"/><text x="0" y="5.15">1</text></g>
+  <g class="node c0" transform="translate(146 31.25)"><circle r="13.8"/><text x="0" y="5.15">2</text></g>
+  <g class="node c0" transform="translate(176.75 62)"><circle r="13.8"/><text x="0" y="5.15">3</text></g>
+  <g class="node c0" transform="translate(188 104)"><circle r="13.8"/><text x="0" y="5.15">4</text></g>
+  <g class="node c0" transform="translate(176.75 146)"><circle r="13.8"/><text x="0" y="5.15">5</text></g>
+  <g class="node c0" transform="translate(146 176.75)"><circle r="13.8"/><text x="0" y="5.15">6</text></g>
+  <g class="node c0" transform="translate(104 188)"><circle r="13.8"/><text x="0" y="5.15">7</text></g>
+  <g class="node c0" transform="translate(62 176.75)"><circle r="13.8"/><text x="0" y="5.15">8</text></g>
+  <g class="node c0" transform="translate(31.25 146)"><circle r="13.8"/><text x="0" y="5.15">9</text></g>
+  <g class="node c0" transform="translate(20 104)"><circle r="13.8"/><text x="0" y="5.15">10</text></g>
+  <g class="node c0" transform="translate(31.25 62)"><circle r="13.8"/><text x="0" y="5.15">11</text></g>
+  <g class="node c0" transform="translate(62 31.25)"><circle r="13.8"/><text x="0" y="5.15">12</text></g>
+</svg>
+            </div>
+            <div class="graph" id="batch-graph" role="group" aria-label="Random batches · 随机分批"><svg aria-hidden="true" class="network batched" viewBox="0 0 208 208">
+  <path class="pair-lines c0" d="M55 23L23 79 M55 23L87 79 M23 79L87 79"/>
+  <path class="pair-lines c1" d="M153 23L121 79 M153 23L185 79 M121 79L185 79"/>
+  <path class="pair-lines c2" d="M55 121L23 177 M55 121L87 177 M23 177L87 177"/>
+  <path class="pair-lines c3" d="M153 121L121 177 M153 121L185 177 M121 177L185 177"/>
+  <g class="node c0" transform="translate(55 23)"><circle r="13.8"/><text x="0" y="5.15">1</text></g>
+  <g class="node c0" transform="translate(23 79)"><circle r="13.8"/><text x="0" y="5.15">5</text></g>
+  <g class="node c0" transform="translate(87 79)"><circle r="13.8"/><text x="0" y="5.15">9</text></g>
+  <g class="node c1" transform="translate(153 23)"><circle r="13.8"/><text x="0" y="5.15">8</text></g>
+  <g class="node c1" transform="translate(121 79)"><circle r="13.8"/><text x="0" y="5.15">3</text></g>
+  <g class="node c1" transform="translate(185 79)"><circle r="13.8"/><text x="0" y="5.15">12</text></g>
+  <g class="node c2" transform="translate(55 121)"><circle r="13.8"/><text x="0" y="5.15">4</text></g>
+  <g class="node c2" transform="translate(23 177)"><circle r="13.8"/><text x="0" y="5.15">10</text></g>
+  <g class="node c2" transform="translate(87 177)"><circle r="13.8"/><text x="0" y="5.15">7</text></g>
+  <g class="node c3" transform="translate(153 121)"><circle r="13.8"/><text x="0" y="5.15">2</text></g>
+  <g class="node c3" transform="translate(121 177)"><circle r="13.8"/><text x="0" y="5.15">11</text></g>
+  <g class="node c3" transform="translate(185 177)"><circle r="13.8"/><text x="0" y="5.15">6</text></g>
+</svg>
+              <span class="sr membership" aria-live="polite" aria-atomic="true"></span>
+            </div>
+          </div>
+        </figure>
+        <figure class="ap">
+          <div class="fig-title"><h3 id="ap-title"><span class="en">Asymptotic preservation (AP)</span><span class="zh">渐近保持性（AP）</span></h3></div>
+          <div class="diagram" role="group" aria-labelledby="ap-title">
+            <div class="corner"><div class="law"><math xmlns="http://www.w3.org/1998/Math/MathML" alttext="\tilde{F}^N_t"><msubsup><mover accent="true"><mi>F</mi><mo stretchy="false">~</mo></mover><mi>t</mi><mi>N</mi></msubsup></math></div><div class="law-name"><span class="en">Random batch system</span><span class="zh">随机分批系统</span></div></div><div class="limit hor"><span><i>N</i> → ∞</span><b aria-hidden="true"></b></div><div class="corner"><div class="law"><math xmlns="http://www.w3.org/1998/Math/MathML" alttext="\tilde{f}_t"><msub><mover accent="true"><mi>f</mi><mo stretchy="false">~</mo></mover><mi>t</mi></msub></math></div><div class="law-name"><span class="en">Discrete mean-field law</span><span class="zh">离散平均场分布</span></div></div>
+            <div class="limit vert"><b aria-hidden="true"></b><span><i>τ</i> → 0</span></div><div></div><div class="limit vert"><b aria-hidden="true"></b><span><i>τ</i> → 0</span></div>
+            <div class="corner"><div class="law"><math xmlns="http://www.w3.org/1998/Math/MathML" alttext="F^N_t"><msubsup><mi>F</mi><mi>t</mi><mi>N</mi></msubsup></math></div><div class="law-name"><span class="en">Full particle system</span><span class="zh">全相互作用粒子系统</span></div></div><div class="limit hor"><span><i>N</i> → ∞</span><b aria-hidden="true"></b></div><div class="corner"><div class="law"><math xmlns="http://www.w3.org/1998/Math/MathML" alttext="f_t"><msub><mi>f</mi><mi>t</mi></msub></math></div><div class="law-name"><span class="en">Mean-field equation</span><span class="zh">平均场方程</span></div></div>
+          </div>
+        </figure>
+      </div>
+    </section>
+    <section id="education" aria-labelledby="edu-title">
+      <h2 id="edu-title"><span class="en">Education</span><span class="zh">教育经历</span></h2>
+      <ul class="degrees">
+        <li class="entry">
+          <div class="period"><span class="en">2021–2027 <span class="expected">(expected)</span></span><span class="zh">2021–2027 年<span class="expected">（预计）</span></span></div>
+          <div class="content">
+            <img class="seal seal-sjtu" src="sjtu.png" width="256" height="256" alt="">
+            <h3><span class="en">Shanghai Jiao Tong University</span><span class="zh">上海交通大学</span></h3>
+            <p class="institutes"><a href="https://www.math.sjtu.edu.cn/Default/index"><span class="en">School of Mathematical Sciences</span><span class="zh">数学科学学院</span></a><a href="https://ins.sjtu.edu.cn"><span class="en">Institute of Natural Sciences</span><span class="zh">自然科学研究院</span></a></p>
+            <p class="degree"><span class="en">PhD candidate in Mathematics</span><span class="zh">数学专业博士研究生</span><span class="sep">·</span><span class="en">Advised by </span><span class="zh">导师 </span><a href="https://ins.sjtu.edu.cn/people/shijin/#publications"><span class="en">Shi Jin</span><span class="zh">金石</span></a></p>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="period"><span class="en">2017–2021</span><span class="zh">2017–2021 年</span></div>
+          <div class="content">
+            <img class="seal seal-whu" src="whu.png" width="256" height="256" alt="">
+            <h3><span class="en">Wuhan University</span><span class="zh">武汉大学</span></h3>
+            <p class="institutes"><a href="http://maths.whu.edu.cn"><span class="en">School of Mathematics and Statistics</span><span class="zh">数学与统计学院</span></a></p>
+            <p class="degree"><span class="en">BSc in Mathematics</span><span class="zh">数学专业理学学士</span><span class="sep">·</span><span class="en">Advised by </span><span class="zh">导师 </span><span class="en">Ning Jiang</span><span class="zh">江宁</span></p>
+            <p class="thesis en"><span class="topic-label">Undergraduate research</span><em>Boundary Layer Analysis and Hydrodynamic Limits for Linearized Boltzmann Equations with Maxwell Reflection Boundary Conditions</em></p>
+            <p class="thesis zh"><span class="topic-label">本科研究课题</span>Maxwell 反射边界条件下线性化 Boltzmann 方程的边界层分析与流体力学极限</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section id="publications" aria-labelledby="pub-title">
+      <div class="section-title">
+        <h2 id="pub-title"><span class="en">Publications &amp; preprints</span><span class="zh">论文与预印本</span></h2>
+        <a class="download" href="publications.bib" download="zhenyu-huang.bib"><span class="en">Download BibTeX</span><span class="zh">下载 BibTeX</span></a>
+      </div>
+      <article class="entry paper">
+        <time datetime="2026">2026</time>
+        <div class="content">
+          <h3 lang="en"><a href="https://arxiv.org/abs/2612.50886v1">Mean field error estimates for the random batch method with singular Biot–Savart interactions</a></h3>
+          <p class="authors"><strong>Zhenyu Huang</strong>, <a class="author-link" href="https://ins.sjtu.edu.cn/people/shijin/#publications">Shi Jin</a><span class="en"> and </span><span class="zh">, </span><a class="author-link" href="https://ins.sjtu.edu.cn/people/leili/">Lei Li</a></p>
+          <p class="venue"><em class="en">Preprint</em><span class="zh">预印本</span><span class="sep">·</span>arXiv:2612.50886v1</p>
+          <div class="actions">
+            <a href="https://arxiv.org/abs/2612.50886v1">arXiv</a>
+            <button aria-controls="singular-abstract" aria-expanded="false"><span class="en">Abstract</span><span class="zh">摘要</span></button>
+            <button aria-controls="singular-bib" aria-expanded="false">BibTeX</button>
+          </div>
+          <div hidden class="panel abstract" id="singular-abstract">
+            <p lang="en" class="original">We establish a quantitative mean field limit for the Random Batch Method (RBM) applied to the vortex model on the whole space with positive viscosity and the singular Biot–Savart kernel, where <span class="math">N</span> vortices are randomly partitioned into batches of fixed size at intervals of length <span class="math">τ</span> and evolve continuously within each batch. Conditioning the joint law on the sequence of random partitions, we prove that its expected normalized relative entropy with respect to the tensorized vorticity law is of order <span class="math">O(N⁻¹ + τ)</span> on any finite time interval. To handle the singular kernel, we first derive a relative entropy inequality conditionally on a fixed partition history, exploiting the antisymmetry of the Biot–Savart kernel and logarithmic derivative estimates for the vorticity to compensate for the singularity. To control the additional error introduced by the RBM, we combine a relative entropy estimate for a single batch with the Hellinger inequality and synchronous coupling.</p>
+            <details class="translation zh" lang="zh-CN">
+              <summary>中文译文</summary>
+              <p>我们研究正黏性、全空间情形下具有奇异 Biot–Savart 核的涡模型，建立了随机分批法（RBM）的定量平均场极限。每隔 <span class="math">τ</span> 个时间单位，将 <span class="math">N</span> 个涡随机分成大小固定的若干组，各组内的涡连续演化。给定随机分组序列，考虑粒子的条件联合分布。我们证明，在任意有限时间区间内，该分布相对于涡量分布张量积的归一化相对熵的期望为 <span class="math">O(N⁻¹ + τ)</span>。为了处理核的奇异性，我们先在给定分组历史的条件下推导相对熵不等式，利用 Biot–Savart 核的反对称性和涡量的对数导数估计补偿奇异性。为了控制随机分批法引入的额外误差，我们将单个批次的相对熵估计与 Hellinger 不等式及同步耦合相结合。</p>
+            </details>
+          </div>
+          <div hidden class="panel bib" id="singular-bib">
+            <button class="copy"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite"><span class="en">Copy</span><span class="zh">复制</span></span></button>
+            <pre><code>@misc{HuangJinLi2026BiotSavart,
+  author = {Huang, Zhenyu and Jin, Shi and Li, Lei},
+  title = {Mean field error estimates for the random batch method with singular {Biot--Savart} interactions},
+  year = {2026},
+  eprint = {2612.50886},
+  archivePrefix = {arXiv},
+  primaryClass = {math.NA},
+  url = {https://arxiv.org/abs/2612.50886v1}
+}</code></pre>
+          </div>
+        </div>
+      </article>
+      <article class="entry paper">
+        <time datetime="2026">2026</time>
+        <div class="content">
+          <h3 lang="en"><a href="https://arxiv.org/abs/2608.06533">Mean field error estimate of the random batch method for vortex blob dynamics for the 2D Navier–Stokes Equation</a></h3>
+          <p class="authors"><strong>Zhenyu Huang</strong></p>
+          <p class="venue"><em class="en">Preprint</em><span class="zh">预印本</span><span class="sep">·</span>arXiv:2608.06533</p>
+          <div class="actions">
+            <a href="https://arxiv.org/abs/2608.06533">arXiv</a>
+            <button aria-controls="vortex-abstract" aria-expanded="false"><span class="en">Abstract</span><span class="zh">摘要</span></button>
+            <button aria-controls="vortex-bib" aria-expanded="false">BibTeX</button>
+          </div>
+          <div hidden class="panel abstract" id="vortex-abstract">
+            <p lang="en" class="original">We propose and analyze the random batch vortex blob method for the 2D Navier–Stokes equation in vorticity form on the whole plane. The vortex blob method is based on an interacting particle system of <span class="math">N</span> particles with computational complexity of <span class="math">O(N²)</span>, which is reduced to <span class="math">O(N)</span> by the random batch method. Our main result is a quantitative law level mean field error estimate whose dependence on the blob radius remains algebraic. We treat the two main error mechanisms separately. The random batch error is controlled through a locally coupled auxiliary partition, a symmetric law comparison, and Fisher-information dissipation. The mean field fluctuation is estimated by exploiting the oddness and divergence-free structure of the Biot–Savart kernel. For smooth, strictly positive initial vorticity, we prove on every finite time interval a normalized relative entropy bound of order <span class="math">O(ε⁻⁴τ² + N⁻¹)</span>, with constants independent of <span class="math">N</span>, <span class="math">τ</span>, and <span class="math">ε</span>. Here <span class="math">τ</span> is the batch refreshing interval and <span class="math">ε</span> is the blob radius. As a consequence, the fixed-particle marginals converge strongly in <span class="math">L¹</span> to tensor products of the regularized vorticity solution when <span class="math">N → ∞</span> and <span class="math">ε⁻²τ → 0</span>.</p>
+            <details class="translation zh" lang="zh-CN">
+              <summary>中文译文</summary>
+              <p>我们提出并分析了用于求解全平面上二维 Navier–Stokes 方程涡量形式的随机分批涡团法。涡团法基于由 <span class="math">N</span> 个粒子组成的相互作用粒子系统，随机分批法将其计算复杂度从 <span class="math">O(N²)</span> 降至 <span class="math">O(N)</span>。我们的主要结果是分布层面的定量平均场误差估计，其中对涡团半径的依赖保持为代数阶。我们分别处理两类主要误差。对于随机分批误差，我们通过局部耦合的辅助分组、对称的分布比较以及 Fisher 信息耗散加以控制。对于平均场涨落，我们利用 Biot–Savart 核的奇函数性质与无散结构进行估计。对于光滑且严格为正的初始涡量，我们证明，在任意有限时间区间内，归一化相对熵的上界为 <span class="math">O(ε⁻⁴τ² + N⁻¹)</span>，常数与 <span class="math">N</span>、<span class="math">τ</span> 和 <span class="math">ε</span> 无关。其中 <span class="math">τ</span> 为重新分批的时间间隔，<span class="math">ε</span> 为涡团半径。因此，当 <span class="math">N → ∞</span> 且 <span class="math">ε⁻²τ → 0</span> 时，固定数目粒子的边缘分布在 <span class="math">L¹</span> 中强收敛到正则化涡量解的张量积。</p>
+            </details>
+          </div>
+          <div hidden class="panel bib" id="vortex-bib">
+            <button class="copy"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite"><span class="en">Copy</span><span class="zh">复制</span></span></button>
+            <pre><code>@misc{Huang2026Vortex,
+  author = {Huang, Zhenyu},
+  title = {Mean field error estimate of the random batch method for vortex blob dynamics for the {2D Navier--Stokes} Equation},
+  year = {2026},
+  eprint = {2608.06533},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2608.06533}
+}</code></pre>
+          </div>
+        </div>
+      </article>
+      <article class="entry paper">
+        <time datetime="2025">2025</time>
+        <div class="content">
+          <h3 lang="en"><a href="https://doi.org/10.1051/m2an/2024071">Mean field error estimate of the random batch method for large interacting particle system</a></h3>
+          <p class="authors"><strong>Zhenyu Huang</strong>, <a class="author-link" href="https://ins.sjtu.edu.cn/people/shijin/#publications">Shi Jin</a><span class="en"> and </span><span class="zh">, </span><a class="author-link" href="https://ins.sjtu.edu.cn/people/leili/">Lei Li</a></p>
+          <p class="venue"><em>ESAIM: M2AN</em> 59 (1), 265–289</p>
+          <div class="actions">
+            <a href="https://arxiv.org/abs/2403.08336">arXiv</a>
+            <a href="https://doi.org/10.1051/m2an/2024071"><span class="en">Journal</span><span class="zh">期刊</span></a>
+            <button aria-controls="rbm-abstract" aria-expanded="false"><span class="en">Abstract</span><span class="zh">摘要</span></button>
+            <button aria-controls="rbm-bib" aria-expanded="false">BibTeX</button>
+          </div>
+          <div hidden class="panel abstract" id="rbm-abstract">
+            <p lang="en" class="original">The random batch method (RBM) proposed in Jin et al. [J. Comput. Phys. 400 (2020) 108877] for large interacting particle systems is an efficient with linear complexity in particle numbers and highly scalable algorithm for <span class="math">N</span>-particle interacting systems and their mean-field limits when <span class="math">N</span> is large. We consider in this work the quantitative error estimate of RBM toward its mean-field limit, the Fokker–Planck equation. Under mild assumptions, we obtain a uniform-in-time <span class="math">O(τ² + 1/N)</span> bound on the scaled relative entropy between the joint law of the random batch particles and the tensorized law at the mean-field limit, where <span class="math">τ</span> is the time step size and <span class="math">N</span> is the number of particles. Therefore, we improve the existing rate in discretization step size from <span class="math">O(√τ)</span> to <span class="math">O(τ)</span> in terms of the Wasserstein distance.</p>
+            <details class="translation zh" lang="zh-CN">
+              <summary>中文译文</summary>
+              <p>Jin 等人 [J. Comput. Phys. 400 (2020) 108877] 为大规模相互作用粒子系统提出的随机分批法（RBM），计算复杂度随粒子数线性增长，具有良好的可扩展性，适用于 <span class="math">N</span> 很大时的相互作用粒子系统及其平均场极限。本文研究随机分批法逼近其平均场极限 Fokker–Planck 方程的定量误差估计。在较弱的假设下，我们证明，随机分批粒子的联合分布相对于平均场极限分布张量积的归一化相对熵具有时间一致的 <span class="math">O(τ² + 1/N)</span> 上界，其中 <span class="math">τ</span> 为时间步长，<span class="math">N</span> 为粒子数。由此，在 Wasserstein 距离下，我们将关于离散时间步长的已有收敛阶从 <span class="math">O(√τ)</span> 提高至 <span class="math">O(τ)</span>。</p>
+            </details>
+          </div>
+          <div hidden class="panel bib" id="rbm-bib">
+            <button class="copy"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite"><span class="en">Copy</span><span class="zh">复制</span></span></button>
+            <pre><code>@article{HuangJinLi2025,
+  author = {Huang, Zhenyu and Jin, Shi and Li, Lei},
+  title = {Mean field error estimate of the random batch method for large interacting particle system},
+  journal = {ESAIM: Mathematical Modelling and Numerical Analysis},
+  year = {2025},
+  volume = {59},
+  number = {1},
+  pages = {265--289},
+  doi = {10.1051/m2an/2024071}
+}</code></pre>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section id="talks" aria-labelledby="talk-title">
+      <h2 id="talk-title"><span class="en">Talks, visits &amp; conferences</span><span class="zh">学术报告、访问与会议</span></h2>
+      <ul class="schedule">
+        <li class="entry">
+          <time datetime="2026-12-15"><span class="en">Dec 2026</span><span class="zh">2026 年 12 月</span></time>
+          <div class="content">
+            <h3><span class="en">Random Batch Method for Interacting Particle Systems: Mean-Field Limits and Convergence Rates</span><span class="zh">相互作用粒子系统的随机分批法：平均场极限与收敛速率</span></h3>
+            <p class="venue"><span class="role"><span class="en">Seminar talk</span><span class="zh">研讨班报告</span></span><span class="sep">·</span><span class="en">Financial/Actuarial Mathematics Seminar, University of Michigan (online)</span><span class="zh">密歇根大学金融与精算数学研讨班（线上）</span></p>
+          </div>
+        </li>
+        <li class="entry">
+          <time datetime="2026-06-28"><span class="en">Jun–Jul 2026</span><span class="zh">2026 年 6–7 月</span></time>
+          <div class="content">
+            <h3><span class="en">Interacting Particle Systems: Theoretical Innovations and Practical Applications</span><span class="zh">相互作用粒子系统：理论创新与实际应用</span></h3>
+            <p class="venue"><span class="role"><span class="en">Poster</span><span class="zh">海报展示</span></span><span class="sep">·</span><span class="en">IASM–BIRS, Hangzhou, China</span><span class="zh">IASM–BIRS，中国杭州</span></p>
+          </div>
+        </li>
+        <li class="entry">
+          <time datetime="2026-05-11"><span class="en">May 11–15, 2026</span><span class="zh">2026 年 5 月 11–15 日</span></time>
+          <div class="content">
+            <h3><span class="en">Beijing International Center for Mathematical Research (BICMR)</span><span class="zh">北京国际数学研究中心（BICMR）</span></h3>
+            <p class="venue"><span class="role"><span class="en">Research visit</span><span class="zh">学术访问</span></span><span class="sep">·</span><span class="en">Peking University, Beijing, China · Invited by <a href="https://faculty.bicmr.pku.edu.cn/~zhenfuwang/">Zhenfu Wang</a></span><span class="zh">北京大学，中国北京 · 应<a href="https://faculty.bicmr.pku.edu.cn/~zhenfuwang/">王振富</a>邀请</span></p>
+          </div>
+        </li>
+        <li class="entry">
+          <time datetime="2025-10"><span class="en">Oct 2025</span><span class="zh">2025 年 10 月</span></time>
+          <div class="content">
+            <h3><span class="en">Kinetic Theory: Novel Statistical, Stochastic and Analytical Methods</span><span class="zh">动理学中的统计、随机与分析新方法</span></h3>
+            <p class="venue"><span class="role"><span class="en">Participant</span><span class="zh">参会</span></span><span class="sep">·</span><span class="en">SLMath, University of California, Berkeley, USA</span><span class="zh">美国加州大学伯克利分校，SLMath</span></p>
+          </div>
+        </li>
+        <li class="entry">
+          <time datetime="2025-09"><span class="en">Sep 2025</span><span class="zh">2025 年 9 月</span></time>
+          <div class="content">
+            <h3><span class="en">Gradient Flows Face-to-Face 5</span><span class="zh">Gradient Flows Face-to-Face 5</span></h3>
+            <p class="venue"><span class="role"><span class="en">Invited talk</span><span class="zh">邀请报告</span></span><span class="sep">·</span><span class="en">Granada, Spain</span><span class="zh">西班牙格拉纳达</span></p>
+          </div>
+        </li>
+        <li class="entry">
+          <time datetime="2025-07"><span class="en">Jul 2025</span><span class="zh">2025 年 7 月</span></time>
+          <div class="content">
+            <h3><span class="en">Workshop on New Perspectives in Nonlocal and Nonlinear PDEs</span><span class="zh">非局部与非线性偏微分方程新视角研讨会</span></h3>
+            <p class="venue"><span class="role"><span class="en">Invited talk</span><span class="zh">邀请报告</span></span><span class="sep">·</span><span class="en">Anacapri, Italy</span><span class="zh">意大利阿纳卡普里</span></p>
+          </div>
+        </li>
+        <li class="entry">
+          <time datetime="2024-10"><span class="en">Oct 2024</span><span class="zh">2024 年 10 月</span></time>
+          <div class="content">
+            <h3><span class="en">2nd National Doctoral Forum on Frontiers in Mathematics</span><span class="zh">第二届全国数学前沿博士生学术交流论坛</span></h3>
+            <p class="venue"><span class="role"><span class="en">Talk</span><span class="zh">学术报告</span></span><span class="sep">·</span><span class="en">Peking University, Beijing, China</span><span class="zh">北京大学，中国北京</span></p>
+          </div>
+        </li>
+        <li class="entry">
+          <time datetime="2024-07"><span class="en">Jul 2024</span><span class="zh">2024 年 7 月</span></time>
+          <div class="content">
+            <h3><span class="en">19th International Conference on Hyperbolic Problems: Theory, Numerics and Applications</span><span class="zh">第十九届国际双曲问题会议：理论、数值与应用</span></h3>
+            <p class="venue"><span class="role"><span class="en">Contributed talk</span><span class="zh">投稿报告</span></span><span class="sep">·</span><span class="en">Shanghai Jiao Tong University, Shanghai, China</span><span class="zh">上海交通大学，中国上海</span></p>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section id="teaching" aria-labelledby="teaching-title">
+      <h2 id="teaching-title"><span class="en">Teaching</span><span class="zh">教学经历</span></h2>
+      <p class="subtitle"><span class="en">Teaching assistant at Shanghai Jiao Tong University</span><span class="zh">上海交通大学课程助教</span></p>
+      <ul class="courses">
+        <li class="entry">
+          <time datetime="2026-09"><span class="en">Fall 2026</span><span class="zh">2026 年秋</span></time>
+          <div><span class="en">Introduction to Dynamical Systems</span><span class="zh">动力系统导论</span><span class="course">MATH8005</span></div>
+        </li>
+        <li class="entry">
+          <time datetime="2024-09"><span class="en">Fall 2024</span><span class="zh">2024 年秋</span></time>
+          <div><span class="en">Partial Differential Equations</span><span class="zh">偏微分方程</span><span class="course">MATH3503</span></div>
+        </li>
+        <li class="entry">
+          <time datetime="2023-09"><span class="en">Fall 2023</span><span class="zh">2023 年秋</span></time>
+          <div><span class="en">Advanced Computational Methods</span><span class="zh">高等计算方法</span><span class="course">MATH6206</span></div>
+        </li>
+        <li class="entry">
+          <time datetime="2022-09"><span class="en">Fall 2022</span><span class="zh">2022 年秋</span></time>
+          <div><span class="en">Measure Theory and Probability</span><span class="zh">测度论与概率论</span><span class="course">STAT6104</span></div>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <dialog class="lightbox" aria-label="Zhenyu Huang · 黄镇宇">
+    <form method="dialog"><button type="submit" aria-label="Close · 关闭" autofocus>×</button></form>
+    <img width="1296" height="1728" alt="Zhenyu Huang with parrots · 黄镇宇与鹦鹉的合照">
+  </dialog>
+  <footer class="wrap">
+    <span>© 2027 <span class="en">Zhenyu Huang</span><span class="zh">黄镇宇</span></span>
+    <a href="#about"><span class="en">Back to top</span><span class="zh">返回顶部</span></a>
+  </footer>
 </body>
 </html>
